@@ -1,0 +1,242 @@
+[
+  {
+    "name": {
+      "common": "United States",
+      "official": "United States of America"
+    },
+    "capital": ["Washington, D.C."],
+    "flags": {
+      "png": "https://flagcdn.com/w320/us.png",
+      "svg": "https://flagcdn.com/us.svg"
+    },
+    "region": "Americas",
+    "subregion": "North America",
+    "population": 331900000,
+    "cca2": "US",
+    "cca3": "USA"
+  },
+  {
+    "name": {
+      "common": "Canada",
+      "official": "Canada"
+    },
+    "capital": ["Ottawa"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ca.png",
+      "svg": "https://flagcdn.com/ca.svg"
+    },
+    "region": "Americas",
+    "subregion": "North America",
+    "population": 38000000,
+    "cca2": "CA",
+    "cca3": "CAN"
+  },
+  {
+    "name": {
+      "common": "France",
+      "official": "French Republic"
+    },
+    "capital": ["Paris"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/fr.png",
+      "svg": "https://flagcdn.com/fr.svg"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "population": 67400000,
+    "cca2": "FR",
+    "cca3": "FRA"
+  },
+  {
+    "name": {
+      "common": "Germany",
+      "official": "Federal Republic of Germany"
+    },
+    "capital": ["Berlin"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/de.png",
+      "svg": "https://flagcdn.com/de.svg"
+    },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "population": 83200000,
+    "cca2": "DE",
+    "cca3": "DEU"
+  },
+  {
+    "name": {
+      "common": "Japan",
+      "official": "Japan"
+    },
+    "capital": ["Tokyo"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/jp.png",
+      "svg": "https://flagcdn.com/jp.svg"
+    },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "population": 125800000,
+    "cca2": "JP",
+    "cca3": "JPN"
+  },
+  {
+    "name": {
+      "common": "Australia",
+      "official": "Commonwealth of Australia"
+    },
+    "capital": ["Canberra"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/au.png",
+      "svg": "https://flagcdn.com/au.svg"
+    },
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "population": 25700000,
+    "cca2": "AU",
+    "cca3": "AUS"
+  },
+  {
+    "name": {
+      "common": "Brazil",
+      "official": "Federative Republic of Brazil"
+    },
+    "capital": ["Brasília"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/br.png",
+      "svg": "https://flagcdn.com/br.svg"
+    },
+    "region": "Americas",
+    "subregion": "South America",
+    "population": 215300000,
+    "cca2": "BR",
+    "cca3": "BRA"
+  },
+  {
+    "name": {
+      "common": "India",
+      "official": "Republic of India"
+    },
+    "capital": ["New Delhi"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/in.png",
+      "svg": "https://flagcdn.com/in.svg"
+    },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "population": 1380000000,
+    "cca2": "IN",
+    "cca3": "IND"
+  },
+  {
+    "name": {
+      "common": "China",
+      "official": "People's Republic of China"
+    },
+    "capital": ["Beijing"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cn.png",
+      "svg": "https://flagcdn.com/cn.svg"
+    },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "population": 1439000000,
+    "cca2": "CN",
+    "cca3": "CHN"
+  },
+  {
+    "name": {
+      "common": "United Kingdom",
+      "official": "United Kingdom of Great Britain and Northern Ireland"
+    },
+    "capital": ["London"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/gb.png",
+      "svg": "https://flagcdn.com/gb.svg"
+    },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "population": 67900000,
+    "cca2": "GB",
+    "cca3": "GBR"
+  },
+  {
+    "name": {
+      "common": "Italy",
+      "official": "Italian Republic"
+    },
+    "capital": ["Rome"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/it.png",
+      "svg": "https://flagcdn.com/it.svg"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "population": 59500000,
+    "cca2": "IT",
+    "cca3": "ITA"
+  },
+  {
+    "name": {
+      "common": "Spain",
+      "official": "Kingdom of Spain"
+    },
+    "capital": ["Madrid"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/es.png",
+      "svg": "https://flagcdn.com/es.svg"
+    },
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "population": 47350000,
+    "cca2": "ES",
+    "cca3": "ESP"
+  },
+  {
+    "name": {
+      "common": "Russia",
+      "official": "Russian Federation"
+    },
+    "capital": ["Moscow"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ru.png",
+      "svg": "https://flagcdn.com/ru.svg"
+    },
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "population": 146700000,
+    "cca2": "RU",
+    "cca3": "RUS"
+  },
+  {
+    "name": {
+      "common": "South Korea",
+      "official": "Republic of Korea"
+    },
+    "capital": ["Seoul"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/kr.png",
+      "svg": "https://flagcdn.com/kr.svg"
+    },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "population": 51780000,
+    "cca2": "KR",
+    "cca3": "KOR"
+  },
+  {
+    "name": {
+      "common": "Mexico",
+      "official": "United Mexican States"
+    },
+    "capital": ["Mexico City"],
+    "flags": {
+      "png": "https://flagcdn.com/w320/mx.png",
+      "svg": "https://flagcdn.com/mx.svg"
+    },
+    "region": "Americas",
+    "subregion": "North America",
+    "population": 128900000,
+    "cca2": "MX",
+    "cca3": "MEX"
+  }
+]
